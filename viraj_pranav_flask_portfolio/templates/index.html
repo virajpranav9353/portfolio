@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Viraj Pranav — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-brand">VIRAJ<span class="gradient-text">.CHRONICLES</span></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a class="active" href="#home">Home</a></li>
+        <LI><a href="#about me">About me</a></LI>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact" class="btn ghost">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <div class="container">
+      <section id="home" class="section">
+        <div class="hero-flex">
+          <div class="hero-left">
+            <img class="avatar-xl" src="static/images/your-photo.jpg" alt="Viraj Pranav portrait" />
+          </div>
+          <div class="hero-right">
+            <h1 class="gradient-text">Viraj Pranav</h1>
+            <p class="tagline caret">Full-Stack Developer • Python • Flask • My SQL</p>
+            <p class="subtext">I design and build fast, secure web apps with a hacker aesthetic and a well presentator.</p>
+            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:12px;">
+              <a class="btn" href="#projects">See Projects</a>
+              <a class="btn danger" href="#contact">Hire Me</a>
+            </div>
+            <hr class="hr-neon" />
+            <ul class="skills">
+              <li class="badge1">Python</li>
+              <li class="badge1">Flask</li>
+              <li class="badge1">PostgreSQL</li>
+              <li class="badge1">React</li>
+              <li class="badge1">My SQL</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about me" class="section">
+          <h2>About Me</h2>
+          <p>I’m a person from Bidadi, a small rural town near Bengaluru.A big guy with even bigger dreams.
+            From a young age, I wanted to see success early. What started as a dream soon became a goal, and that goal
+            grew into an ambition. Today, I believe I’m getting very, very close to achieving it.<br>
+            The path I chose wasn’t easy.It was filled with ups and downs. But along the way, I realized something
+            profound,if I could solve the negatives, I could eliminate the fear of falling. With that mindset, I began
+            to embrace challenges instead of avoiding them and that belief is what brought me to where I am today.
+            My advice for everyone is -- "Whenever life throws a challenge, don’t chase the positive study the
+            negative.Once you understand its depth and rise above it, the positive will quietly walk into your pocket."
+          </p>
+
+
+          <div class="interest-icons" style="margin-top:24px">
+            <div class="interest-card">
+              <img class="icon" src="{{ url_for('static', filename='icons/code.svg') }}" alt="Where It All Began">
+              <h3>🎓Where It All Began📌</h3>
+              <p class="subtext">
+                🎯📚My journey took root in 2022–23, when I graduated from Cambridge Public School, Channapatna
+                the first milestone that set the foundation for everything I pursue today.<br>
+                🎯📚My academic journey continued as I completed my first year of Pre-University at Sri Chaitanya College
+                2023–2024
+                🎯📚After completing my first year of Pre-University at Sri Chaitanya College in 2023–2024,
+                I chose to continue my second year at Rural PU College, Kanakapura.A decision that kept me grounded
+                to my roots while shaping my ambitions even stronger <br>
+                🎯📚At present, I am a first-year student at RajaRajeswari College of Engineering, pursuing a
+                specialization in Internet of Things (IoT), Cybersecurity, and Blockchain Technology.
+              </p>
+            </div>
+            <div class="interest-card">
+              <img class="icon" src="{{ url_for('static', filename='icons/shield.svg') }}" alt="technical skills">
+              <h3>🛠️💻Technical Skills📌</h3>
+              <p class="subtext">
+                Programming: Python, HTML, CSS<br>
+                Frameworks: Flask<br>
+                Domains of Interest: Cybersecurity, IoT, AI, Web Development<br>
+                Tools:MySQL
+              </p>
+            </div>
+            <div class="interest-card">
+              <img class="icon" src="{{ url_for('static', filename='icons/rocket.svg') }}" alt="">
+              <h3>💡What Fueled Me to Become Who I Am Today.📌</h3>
+              <p class="text">
+                Power helps you rise, knowledge helps you lead,But with both you have the force to conquer the world.
+                <br>
+                and Master the negative.The positive will follow you effortlessly.
+              </p>
+          </div>
+        </div>
+      </section>
+      <section id="projects" class="section">
+        <h2>Featured Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="static/images/project1.jpg" alt="Project 1" />
+            <h3>Todo-Manager app </h3>
+            <p class="subtext">A clean and simple task management app built with Tkinter to help users organize
+              daily goals</p>
+            <div class="skills">
+              <span class="badge">Flask</span><span class="badge">OS</span><span class="badge">Tkinter</span>
+            </div>
+          </article>
+          <article class="card">
+            <img src="static/images/project2.jpg" alt="Project 2" />
+            <h3>Weather app </h3>
+            <p class="subtext">A Python-powered weather forecasting app that displays real-time temperature, humidity,
+              and conditions using an intuitive GUI.”</p>
+            <div class="skills">
+              <span class="badge">Python</span><span class="badge">Flask</span><span class="badge">Utils</span>
+            </div>
+          </article>
+          <article class="card">
+            <img src="static/images/project3.jpg" alt="Project 3" />
+            <h3>A personal portfolio</h3>
+            <p class="subtext">A passionate developer crafting real-world solutions with code, creativity, and
+              consistency.</p>
+            <div class="skills">
+              <span class="badge">Python</span><span class="badge">Html</span><span class="badge">CSS</span>
+            </div>
+          </article>
+          <article class="card">
+            <img src="static/images/project4.jpg" alt="Project 4" />
+            <h3>File Crypto menu.</h3>
+            <p class="subtext">Manage your wallets and track your crypto growth.
+              Trade smarter, safer, and with confidence.
+            </p>
+            <div class="skills">
+              <span class="badge">Python</span><span class="badge">Json</span><span class="badge">Hashlib</span>
+              <span class="badge">Pathlib</span><span class="badge">Getpass</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="blog" class="section">
+        <h2>Latest Posts</h2>
+      <div class="grid">
+        <article class="card" style="max-width:460px">
+          <img src="static/images/blog1.jpg" alt="blog1" />
+          <h3>Making the python language easier day by day </h3>
+          <p> Python becomes easier to learn and use when the code is written in a clear and well-organized way.
+            Giving meaningful names, dividing the program into smaller parts, and using tools like linters help find
+            and fix errors easily. Adding type hints and keeping proper formatting also make the code look clean and
+            easy to understand for everyone.</p>
+        </article>
+        <article class="card" style="max-width:460px">
+          <img src="static/images/blog2.jpg" alt="blog2" />
+          <h3>Why I believe a portfolio helps in my career</h3>
+          <p>I believe a portfolio plays an important role in my career because it shows my real skills and projects
+            in action. It helps others understand what I can do, not just what I say. A portfolio builds confidence,
+            creates new opportunities, and helps me grow as a professional in the tech field.
+          </p>
+        </article>
+        <article class="card" style="max-width:460px">
+           <img src="static/images/blog3.jpg" alt="blog3" />
+          <h3>Learning and Growing Through Hackathons</h3>
+          <p>
+            Participating in hackathons helps me learn new skills, work with different people, and solve
+            real-world problems. It allows me to test my ideas, think creatively, and improve my coding abilities
+            under time limits. Hackathons also build confidence and open doors to new opportunities in the tech world.
+
+          </p>
+        </article>
+       </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+            <input required name="name" type="text" placeholder="Your Name">
+            <input required name="email" type="email" placeholder="Email">
+            <textarea required name="message" rows="6" placeholder="Project details / message"></textarea>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+          <div class="contact-info">
+            <p><strong>Email:</strong> <a href="virajpranav9353@gmail.com">virajpranav9353@gmail.com</a></p>
+            <p><strong>Call:</strong> <a href="9353258117">9353258117</a></p>
+            <p><strong>Location:</strong> <a href="Bidadi,Bengaluru,India"Bidadi,Bengaluru, India></a></p>
+            <p><strong>Social:</strong></p>
+            <div class="skills">
+              <a class="btn" href="#" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="#" target="_blank" rel="noopener">Instagram</a>
+            </div>
+            <p class="footer-note">Available for freelance & collaborations.</p>
+          </div>
+          </div>
+        </section>
+    </div>
+  </main>
+</body>
+</html>

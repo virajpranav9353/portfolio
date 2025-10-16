@@ -1,0 +1,131 @@
+#TODO: Download Progress Simulator
+# import time
+#
+# progress = 0
+# while progress <= 100:
+#     print(f"Download in progress... {progress}%")
+#     time.sleep(0.5)  # simulates delay
+#     progress += 20
+#
+# print("Download Complete ✅")
+
+
+#TODO:  ATM PIN Authentication System
+"""
+correct_pin = "1234"
+attempts = 0
+max_attempts = 3
+
+while attempts < max_attempts:
+    entered_pin = input("Enter your ATM PIN: ")
+    if entered_pin == correct_pin:
+        print("Access granted ✅")
+        break
+    else:
+        attempts += 1
+        print(f"Incorrect PIN. Attempts left: {max_attempts - attempts}")
+
+if attempts == max_attempts:
+    print("Account locked. Too many incorrect attempts 🚫")
+
+"""
+
+# TODO: ATM PIN Verification - Keeps asking
+#  until user enters correct PIN.
+
+# correct_pin = "1234"
+# entered_pin = ""
+#
+# while entered_pin != correct_pin:
+#     entered_pin = input("Enter your ATM PIN: ")
+#     if entered_pin != correct_pin:
+#         print("Incorrect PIN. Try again.")
+#
+# print("Access granted!")
+
+# TODO: Simple Menu-Driven Program -
+#  Repeats menu until the user exits.
+
+# choice = ""
+#
+# while choice != "4":
+#     print("\nMenu:\n1. Start\n2. Help\n3. About\n4. Exit")
+#     choice = input("Enter your choice: ")
+#
+#     if choice == "1":
+#         print("Starting the program...")
+#     elif choice == "2":
+#         print("Help section...")
+#     elif choice == "3":
+#         print("About us...")
+#     elif choice != "4":
+#         print("Invalid choice. Try again.")
+#
+# print("Goodbye!")
+
+# TODO: Countdown Timer - Countdown for tasks, games, or tests.
+# seconds = 5
+#
+# while seconds > 0:
+#     print(f"Timer: {seconds} seconds remaining")
+#     seconds -= 1
+#
+# print("Time's up!")
+
+# TODO:  User Login with Limited Attempts
+# password = "openai"
+# attempts = 3
+#
+# while attempts > 0:
+#     user_input = input("Enter password: ")
+#     if user_input == password:
+#         print("Login successful!")
+#         break
+#     else:
+#         attempts -= 1
+#         print(f"Wrong password. {attempts} attempts left.")
+#
+# if attempts == 0:
+#     print("Account locked. Try again later.")
+
+
+# TODO :  Password Retry System
+
+# correct_password = "dragon17"
+# attempts = 0
+#
+# while attempts < 2:
+#     entered = input("Enter your password: ")
+#     if entered ==correct_password:
+#         print("Login sucessfull")
+#         break
+#     else:
+#         print("Login unscessfull")
+#         attempts += 1
+#
+# if attempts == 2:
+#     print("Too many errors. Try again some time")
+
+# TODO : Download Progress Simulator
+
+# import time
+#
+# progress = 0
+# while progress <= 100:
+#     print(f"Downloading... {progress}%")
+#     time.sleep(1)
+#     progress += 10
+#
+# print("Instalation compeleted....")
+
+# TODO :  ATM Cash Withdrawal Simulation
+
+# balance = 10000000000000000
+#
+# while balance > 0:
+#     withdraw = int(input("Enter amount to withdraw:"))
+#     if withdraw > balance:
+#         print("Insufficent funds.")
+#         break
+#     balance -= withdraw
+#     print(f"Withdrawl successful. Remaining balance: ${balance}")
